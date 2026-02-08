@@ -1,6 +1,6 @@
 {
   "name": "spinning-cd-case",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "interactive 3d cd jewel case component for react",
   "main": "./dist/index.js",
